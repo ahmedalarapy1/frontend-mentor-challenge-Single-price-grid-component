@@ -1,0 +1,115 @@
+:root {
+  
+  --Teal-500: hsl(179, 62%, 43%);         
+  --Teal-400: hsl(179, 62%, 47%);         
+  --Green-400: hsl(71, 73%, 54%);         
+  --Green-500: hsl(71, 73%, 44%);         
+  
+  --Teal-100: hsl(204, 43%, 93%);         
+  --Gray-500: hsl(218, 22%, 67%);         
+  --White-100: hsl(0, 0%, 100%);          
+  --White-trans: hsla(0, 0%, 100%, 0.75); 
+}
+body{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: var(--Teal-100);
+    font-family:  'Karla' , sans-serif , 'Grotesque';
+    flex-direction: column;
+    flex-wrap: wrap;
+    min-height: 100dvh;
+}
+main{
+    justify-items: center;}
+section{
+    overflow: hidden;
+    align-self: center;
+    background-color: var(--White-100);
+    border-radius: 10px;
+    box-shadow: 0px 1px 50px  #686868;
+    width: max(60% , 20rem);
+    display: grid;
+    grid-template-columns: repeat(6,1fr);
+    grid-template-rows: auto;
+    grid-template-areas: "top top top top top top" 
+     "price price price info info info";
+}
+.top{
+    *{
+        margin: 0px;
+    }
+   gap: 1.5rem; 
+grid-area:top;
+p{
+    color: var(--Gray-500);
+    line-height: 1.6;
+}
+}
+.top>h1{
+    color: var(--Teal-500);
+    font-size: 1.5rem;
+}
+.top>h2{
+    color: var(--Green-400);
+    font-size: 1rem;
+}
+.price{
+grid-area:price;
+background-color:var(--Teal-400);
+justify-content: space-between;
+color: var(--White-trans);
+button{
+    padding: 1rem;
+    width: 100%;
+    border: none;
+    border-radius: 10px;
+    box-shadow: 0px 10px 20px rgba(0, 0, 0, 0.6);
+    background-color: var(--Green-400);
+}
+div{
+    display: flex;
+    align-items: center;
+    gap: 5px;
+}
+strong{
+    font-size: 2rem;
+    color: var(--White-100);
+}
+span{
+    font-size: 0.9rem;
+}
+}
+.info{
+grid-area:info;
+background-color: var(--Teal-500);
+color: var(--White-100);
+h2{
+    margin: 0px;
+    font-size: 1.5rem;
+}
+ul{
+    list-style: none;
+    padding: unset;
+    display: flex;
+    flex-direction: column;
+    color: var(--White-trans);
+    gap: 0.45rem;
+}
+}
+article{
+    padding: 2rem;
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    flex-direction: column;
+}
+@media (max-width:600px){
+ section{
+        grid-template-columns:1fr;
+        grid-template-areas: "top " 
+     "price "
+     "info ";
+
+ }   
+}
